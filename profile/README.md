@@ -16,6 +16,26 @@
 ### Lo último
 
 <!-- ACTIVIDAD:INICIO -->
+
+<table><tr><td valign="top" width="58%">
+
+**Actividad reciente**
+
+- **20 dic** · Se abrió [#1 ](undefined) en [.github](https://github.com/willedtech/.github)
+
+</td><td valign="top">
+
+**Repositorios nuevos**
+
+- [workshops](https://github.com/willedtech/workshops) · Material por sesión (retos, enlaces al VOD, soluciones y notas). · <sub>5 mar</sub>
+- [snippets](https://github.com/willedtech/snippets) · Recetas autocontenidas de programación (ejemplos mínimos reproducibles). · <sub>5 mar</sub>
+- [knowledge-base](https://github.com/willedtech/knowledge-base) · <sub>4 mar</sub>
+- [.github](https://github.com/willedtech/.github) · <sub>4 mar</sub>
+
+</td></tr></table>
+
+<sub>Se actualiza sola cada pocas horas con la actividad pública de GitHub · última vez: 2026-12-21</sub>
+
 <!-- ACTIVIDAD:FIN -->
 
 ### Proyectos
