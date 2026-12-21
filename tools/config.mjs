@@ -26,7 +26,7 @@ export const TERMINAL = [
     '1. Asiste a la sesión en vivo en Twitch',
     '2. Resuelve el reto de la sesión en workshops',
     '3. Si encontraste un error interesante, cuéntalo en la knowledge base',
-    '4. Si tu solución se vuelve receta, propónla en snippets',
+    '4. Si tu solución se vuelve receta, proponla en snippets',
   ]],
   ['ls comunidad/', ['knowledge-base/  workshops/  snippets/']],
 ];

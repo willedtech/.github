@@ -231,6 +231,7 @@ function panel(m) {
   // Lenguajes.
   const lx = pad + aw + gap, lw = W - pad - lx, colores = [v[500], O, Y, v[300], v[700], GR];
   o.push(tarjeta(M, lx, ay, lw, ah), icono('code', lx + 28, ay + 26, 32, M.acento), texto(ORG ? 'Lenguajes en sus repos' : 'Lenguajes en mis repos', 'texto', 24, lx + 72, ay + 51, M.tinta));
+  if (!d.lenguajes.length) partir('Los repositorios públicos son documentación y talleres en Markdown: no tienen código que medir todavía.', 'texto', 20, lw - 56).forEach((l, i) => o.push(texto(l, 'texto', 20, lx + 28, ay + 110 + i * 28, M.tenue)));
   d.lenguajes.slice(0, 6).forEach((l, i) => {
     const y = ay + 96 + i * 32, bx = lx + 200, bw = lw - 200 - 100;
     o.push(texto(l.nombre, 'texto', 19, lx + 28, y + 13, M.suave),
