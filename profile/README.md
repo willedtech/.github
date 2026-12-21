@@ -1,36 +1,40 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-oscuro.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-claro.svg">
-  <img alt="WillEdTech · Tecnología educativa que se construye en vivo" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-oscuro.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-claro.svg"><img alt="WillEdTech · Tecnología educativa que se construye en vivo" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/banner-oscuro.svg" width="100%"></picture>
 
 **WillEdTech** convierte clases en vivo en conocimiento reutilizable. Construimos plataformas, recursos y talleres para docentes y estudiantes, y los desarrollamos a la vista de todos.
 
-### Aprende con nosotros
+<p>
+  <a href="https://www.twitch.tv/herrerawilliamh"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-en_vivo-5464BF?style=flat-square&logo=twitch&logoColor=white"></a>
+  <a href="https://github.com/willedtech/knowledge-base/discussions"><img alt="Discussions" src="https://img.shields.io/badge/Discussions-pregunta_o_comparte-5464BF?style=flat-square&logo=github&logoColor=white"></a>
+</p>
 
-| Paso | Dónde |
-|---|---|
-| 1. Asiste a la sesión en vivo | [Twitch](https://www.twitch.tv/herrerawilliamh) |
-| 2. Resuelve el reto de la sesión | [workshops](https://github.com/willedtech/workshops) |
-| 3. Si encontraste un error interesante, cuéntalo | [Discussions de la knowledge base](https://github.com/willedtech/knowledge-base/discussions) |
-| 4. Si tu solución se vuelve receta, propónla | [snippets](https://github.com/willedtech/snippets) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/terminal-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/terminal-claro.svg"><img alt="Misión y cómo aprender con WillEdTech" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/terminal-oscuro.svg" width="100%"></picture>
 
-### Productos
+### Actividad de la comunidad
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-oscuro.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-claro.svg">
-  <img alt="Productos WillEdTech: Learning, Campus, Author, Interact, Forge, Platform Studio, Pad, LiveCodes, OpenProject e IoT" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-oscuro.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/panel-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/panel-claro.svg"><img alt="Cifras de los repositorios públicos de WillEdTech, actividad del último año y lenguajes" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/panel-oscuro.svg" width="100%"></picture>
 
-Código abierto de la familia: [WillEdTech Forge](https://github.com/herrerawilliamh/willedtech-forge) · [WillEdTech Campus para Moodle](https://github.com/herrerawilliamh/moodle-theme_willedtech) · [generador de cursos con Reveal.js](https://github.com/herrerawilliamh/create-openclass-uniminuto-revealjs)
+### Lo último
 
-### Repositorios de la comunidad
+<!-- ACTIVIDAD:INICIO -->
+<!-- ACTIVIDAD:FIN -->
 
-- [knowledge-base](https://github.com/willedtech/knowledge-base): preguntas, aprendizajes y errores documentados.
-- [workshops](https://github.com/willedtech/workshops): una carpeta por sesión, con su reto y su solución.
-- [snippets](https://github.com/willedtech/snippets): ejemplos mínimos reproducibles por tema y lenguaje.
+### Proyectos
+
+<a href="https://github.com/willedtech/workshops"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-1-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-1-claro.svg"><img alt="Workshops: Una carpeta por sesión en vivo, con su reto y su solución." src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-1-oscuro.svg" width="49%"></picture></a>
+<a href="https://github.com/willedtech/snippets"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-2-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-2-claro.svg"><img alt="Snippets: Ejemplos mínimos reproducibles, organizados por tema y lenguaje." src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-2-oscuro.svg" width="49%"></picture></a>
+
+<a href="https://github.com/herrerawilliamh/willedtech-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-3-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-3-claro.svg"><img alt="WillEdTech Forge: Taller local de recursos para el docente. Empaqueta lo que creas y lo entrega a un curso de Author." src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-3-oscuro.svg" width="49%"></picture></a>
+<a href="https://github.com/herrerawilliamh/moodle-theme_willedtech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-4-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-4-claro.svg"><img alt="WillEdTech Campus para Moodle: Tema hijo de Boost para Moodle 5.x que aplica la marca WillEdTech al aula virtual." src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/proyecto-4-oscuro.svg" width="49%"></picture></a>
+
+### La familia WillEdTech
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-oscuro.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-claro.svg"><img alt="Productos WillEdTech: Learning, Campus, Author, Interact, Forge, Platform Studio, Pad, LiveCodes, OpenProject e IoT" src="https://raw.githubusercontent.com/willedtech/.github/main/profile/assets/familia-oscuro.svg" width="100%"></picture>
 
 Antes de participar, lee el [código de conducta](https://github.com/willedtech/.github/blob/main/CODE_OF_CONDUCT.md) y la [guía para contribuir](https://github.com/willedtech/.github/blob/main/CONTRIBUTING.md).
 
 <sub>Hecho por [William Herrera](https://github.com/herrerawilliamh) · Buscando transformar la educación · Explorando tecnologías innovadoras</sub>
+
+<!--
+Las imágenes de profile/assets/ y la sección "Lo último" las actualiza la acción .github/workflows/perfil.yml.
+Textos: tools/config.mjs. Diseño: tools/generar.mjs. Marca: brand/ (sincronizada con brand.lock.json).
+-->
