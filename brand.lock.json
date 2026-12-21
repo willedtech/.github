@@ -1,0 +1,151 @@
+{
+  "app": "perfil-github-org",
+  "public": true,
+  "brand": {
+    "version": "3.12.0",
+    "manifestSha256": "6f9453f7c83962b9e489636d8473ba03a1d8596789b456ecf2bcb91cbc999d8a"
+  },
+  "verifier": "tools/brand-verify.mjs",
+  "files": [
+    {
+      "from": "VERSION",
+      "to": "brand/VERSION",
+      "sha256": "4ee3cbf41cc9299a8d53e8f0b03b6ab94af15583b82e386a10bd47aa51ca0d95"
+    },
+    {
+      "from": "logo/willedtech-horizontal.svg",
+      "to": "brand/logo/willedtech-horizontal.svg",
+      "sha256": "dbb0a0f441fdf0a2a92789ea2fa77f06a2d843b3d98b6d67877f5f9df829ae83"
+    },
+    {
+      "from": "logo/willedtech-horizontal-lema.svg",
+      "to": "brand/logo/willedtech-horizontal-lema.svg",
+      "sha256": "efd0d382e42a0ee20f384ae791fb10e49e786abbd1e961163c88a54dcb3e954e"
+    },
+    {
+      "from": "tools/fonts/merriweather-sans-800.json",
+      "to": "brand/fonts/merriweather-sans-800.json",
+      "sha256": "4c1c7b0c0c7ada7e3db06009568349250908550fc403ef7f582102eebb171f8d"
+    },
+    {
+      "from": "tools/fonts/atkinson-hyperlegible-700.json",
+      "to": "brand/fonts/atkinson-hyperlegible-700.json",
+      "sha256": "98400e57a986369ba1580867b757a0633b24c8e51dcde4b8a32889d1160bdb53"
+    },
+    {
+      "from": "products/learning/learning-marca.svg",
+      "to": "brand/products/learning-marca.svg",
+      "sha256": "927f7b62d1e862d51bbd8cbff922d7e7811e12587980203664e486e4c2ada41c"
+    },
+    {
+      "from": "products/campus/campus-marca.svg",
+      "to": "brand/products/campus-marca.svg",
+      "sha256": "8de5fc7144857b233f361f5812128f1b751e3d07d180a1a73fb3746f5eb7a543"
+    },
+    {
+      "from": "products/author/author-marca.svg",
+      "to": "brand/products/author-marca.svg",
+      "sha256": "58d1f2df631de89ba2418bfdc71e5a10ed475ac296e0da2918c928e435e388d8"
+    },
+    {
+      "from": "products/interact/interact-marca.svg",
+      "to": "brand/products/interact-marca.svg",
+      "sha256": "2eb33e3c9acea34db034c4b0f6e89e5d7d154eaec4f948f7c7062cb7b0e75f9e"
+    },
+    {
+      "from": "products/forge/forge-marca.svg",
+      "to": "brand/products/forge-marca.svg",
+      "sha256": "26ec0adeef8e37e3eb8367db58331bde645c0b4c37911e9b787b7365a676c593"
+    },
+    {
+      "from": "products/platform-studio/platform-studio-marca.svg",
+      "to": "brand/products/platform-studio-marca.svg",
+      "sha256": "4ed32c7867cf73d177169f5a16f4f67585f365ac233a9d4ffb2886653109472c"
+    },
+    {
+      "from": "products/pad/pad-marca.svg",
+      "to": "brand/products/pad-marca.svg",
+      "sha256": "6a12b92f26d311ab985b90947de6d3ba9f96102f4de1391ec5c281483dae3ab6"
+    },
+    {
+      "from": "products/livecodes/livecodes-marca.svg",
+      "to": "brand/products/livecodes-marca.svg",
+      "sha256": "6d5be8683d55c6b92fe07cd229499c47e8b99055f71e6d473eb8ad0c228030a9"
+    },
+    {
+      "from": "products/openproject/openproject-marca.svg",
+      "to": "brand/products/openproject-marca.svg",
+      "sha256": "4eab0847cdf7182a6c13a5697c9b4fac9d48828d8218727ce2711839cc007483"
+    },
+    {
+      "from": "products/iot/iot-marca.svg",
+      "to": "brand/products/iot-marca.svg",
+      "sha256": "ef7bb47f18470d91754ac384e06711c47512cb6018b09f60ebfac8790e178ab1"
+    },
+    {
+      "from": "icons/core/duotone/code.svg",
+      "to": "brand/icons/code.svg",
+      "sha256": "f54b614ac15fed555bfdb57101b7c12094447743475dd2a9f3a89d3cfb44d1b3"
+    },
+    {
+      "from": "icons/core/duotone/star.svg",
+      "to": "brand/icons/star.svg",
+      "sha256": "e523b4d1b966d820611174935825247005a8e79ff39fc7e97dfdfe56687299d6"
+    },
+    {
+      "from": "icons/core/duotone/trend-up.svg",
+      "to": "brand/icons/trend-up.svg",
+      "sha256": "fcba243c0c457cf8158c00bf144e614cab69abdee8a818e7cc72d7114159fbcd"
+    },
+    {
+      "from": "icons/core/duotone/users.svg",
+      "to": "brand/icons/users.svg",
+      "sha256": "c3f06e4403104b9320a7581d5664224310b6589e9bbaf8075f0edc65d4800dcc"
+    },
+    {
+      "from": "icons/core/duotone/terminal.svg",
+      "to": "brand/icons/terminal.svg",
+      "sha256": "16908e924eafdfc3bc5d97662ffdf0bc1cff646f02ab72579c21457d762f01a6"
+    },
+    {
+      "from": "icons/core/duotone/chalkboard.svg",
+      "to": "brand/icons/chalkboard.svg",
+      "sha256": "a3e0263554105f073a8fb00a10634ffcdeb2fe1533d85b301beb511daa910d39"
+    },
+    {
+      "from": "icons/core/duotone/plug.svg",
+      "to": "brand/icons/plug.svg",
+      "sha256": "5f1adea891c16c734c4ae0124c7b2b97743ea19fbe6df037e505ce59d89ab386"
+    },
+    {
+      "from": "icons/core/duotone/chart-bar.svg",
+      "to": "brand/icons/chart-bar.svg",
+      "sha256": "d498654e47295b983f767f9691c2a293fca0b7481e3db2e24d84a921a129fc9b"
+    },
+    {
+      "from": "icons/core/duotone/book-open.svg",
+      "to": "brand/icons/book-open.svg",
+      "sha256": "223da31883e728b1904cd02a45f1f5213d06a3f7de639c1021fedddab93fcb33"
+    },
+    {
+      "from": "icons/core/duotone/graduation-cap.svg",
+      "to": "brand/icons/graduation-cap.svg",
+      "sha256": "0ff8bca9a094846b61fb7abf347b8c0112fa0a2cc6ddc42b6b10407202fcb7b7"
+    },
+    {
+      "from": "icons/core/duotone/globe.svg",
+      "to": "brand/icons/globe.svg",
+      "sha256": "bda7b6e36e5962bae264d0f4cbe45babdcfdedc440be3b7c141d468982c4f1fa"
+    },
+    {
+      "from": "icons/core/duotone/calendar.svg",
+      "to": "brand/icons/calendar.svg",
+      "sha256": "5839fc306164ab970e4fa690d3f41e4452a90871bd0eaa81bb15bdb28add4361"
+    },
+    {
+      "from": "tools/brand-verify.mjs",
+      "to": "tools/brand-verify.mjs",
+      "sha256": "03924d626c7f94fde0ea869800484fbbfbe85b2ce48eb6fa695123870d8ddc8f"
+    }
+  ]
+}
