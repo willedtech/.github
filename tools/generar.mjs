@@ -321,16 +321,17 @@ if (!datos) console.log('Sin datos.json: no se generó el panel ni la actividad 
 const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const diaCorto = (iso) => { const f = new Date(new Date(iso).toLocaleString('en-US', { timeZone: 'America/Bogota' })); return `${f.getDate()} ${MESES[f.getMonth()]}`; };
 const md = (t) => String(t ?? '').replace(/[|<>\[\]]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 140);
+const ref = (a) => a.titulo ? `[#${a.numero} ${md(a.titulo)}](${a.url})` : `[#${a.numero}](${a.url})`;
 const enlaceRepo = (r) => `[${r.split('/')[1]}](https://github.com/${r})`;
 function lineaActividad(a) {
   const yo = !ORG;
   switch (a.tipo) {
     case 'repo': return `${yo ? 'Creé' : 'Nuevo repositorio:'} ${yo ? 'el repositorio ' : ''}${enlaceRepo(a.repo)}${a.descripcion ? `: ${md(a.descripcion)}` : ''}`;
-    case 'version': return `${yo ? 'Publiqué' : 'Se publicó'} la versión [${md(a.tag)}](${a.url}) de ${enlaceRepo(a.repo)}`;
+    case 'version': return `${yo ? 'Publiqué' : 'Se publicó'} la versión [${md(a.tag)}](${a.url || `https://github.com/${a.repo}/releases`}) de ${enlaceRepo(a.repo)}`;
     case 'commits': return a.n ? `${a.n} ${a.n === 1 ? 'commit' : 'commits'} en ${enlaceRepo(a.repo)}` : `Cambios en ${enlaceRepo(a.repo)}`;
-    case 'pr': return `${yo ? 'Abrí' : 'Se abrió'} [#${a.numero} ${md(a.titulo)}](${a.url}) en ${enlaceRepo(a.repo)}`;
-    case 'fusion': return `${yo ? 'Fusioné' : 'Se fusionó'} [#${a.numero} ${md(a.titulo)}](${a.url}) en ${enlaceRepo(a.repo)}`;
-    case 'issue': return `${yo ? 'Abrí' : 'Se abrió'} [#${a.numero} ${md(a.titulo)}](${a.url}) en ${enlaceRepo(a.repo)}`;
+    case 'pr': return `${yo ? 'Abrí' : 'Se abrió'} ${ref(a)} en ${enlaceRepo(a.repo)}`;
+    case 'fusion': return `${yo ? 'Fusioné' : 'Se fusionó'} ${ref(a)} en ${enlaceRepo(a.repo)}`;
+    case 'issue': return `${yo ? 'Abrí' : 'Se abrió'} ${ref(a)} en ${enlaceRepo(a.repo)}`;
   }
 }
 const README = join(AQUI, PERFIL.readme);

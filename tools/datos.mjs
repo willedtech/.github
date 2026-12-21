@@ -101,7 +101,7 @@ for (const e of eventos) {
   let tipo = null, detalle = {};
   if (e.type === 'CreateEvent' && p.ref_type === 'repository') { tipo = 'repo'; detalle = { descripcion: p.description || descripciones[repo] || '' }; }
   else if (e.type === 'ReleaseEvent' && p.action === 'published') { tipo = 'version'; detalle = { tag: p.release?.tag_name, url: p.release?.html_url }; }
-  else if (e.type === 'PushEvent') { tipo = 'commits'; detalle = { n: p.size ?? p.distinct_size ?? p.commits?.length ?? null }; }
+  else if (e.type === 'PushEvent') { tipo = 'commits'; detalle = { n: p.size ?? p.distinct_size ?? p.commits?.length ?? null, antes: p.before, despues: p.head }; }
   else if (e.type === 'PullRequestEvent' && (p.action === 'opened' || (p.action === 'closed' && p.pull_request?.merged))) {
     tipo = p.action === 'opened' ? 'pr' : 'fusion'; detalle = { numero: p.number, titulo: p.pull_request?.title, url: p.pull_request?.html_url };
   } else if (e.type === 'IssuesEvent' && p.action === 'opened') { tipo = 'issue'; detalle = { numero: p.issue?.number, titulo: p.issue?.title, url: p.issue?.html_url }; }
@@ -110,6 +110,22 @@ for (const e of eventos) {
   const dia = fecha.slice(0, 10), previo = actividad.find((a) => a.tipo === 'commits' && tipo === 'commits' && a.repo === repo && a.fecha.slice(0, 10) === dia);
   if (previo) { previo.n = previo.n == null || detalle.n == null ? null : previo.n + detalle.n; continue; }
   actividad.push({ tipo, repo, fecha, ...detalle });
+}
+
+// La API de eventos ya no siempre trae el detalle: se completa con consultas al repo.
+for (const a of actividad.slice(0, 12)) {
+  try {
+    if ((a.tipo === 'pr' || a.tipo === 'fusion') && a.numero && !a.titulo) {
+      const pr = await rest(`/repos/${a.repo}/pulls/${a.numero}`); a.titulo = pr.title; a.url = pr.html_url;
+    } else if (a.tipo === 'issue' && a.numero && !a.titulo) {
+      const is = await rest(`/repos/${a.repo}/issues/${a.numero}`); a.titulo = is.title; a.url = is.html_url;
+    } else if (a.tipo === 'commits' && a.n == null && a.antes && a.despues && !/^0+$/.test(a.antes)) {
+      a.n = (await rest(`/repos/${a.repo}/compare/${a.antes}...${a.despues}`)).total_commits;
+    }
+  } catch { /* si el repo dejó de ser público, la línea queda sin detalle */ }
+  if ((a.tipo === 'pr' || a.tipo === 'fusion') && !a.url && a.numero) a.url = `https://github.com/${a.repo}/pull/${a.numero}`;
+  if (a.tipo === 'issue' && !a.url && a.numero) a.url = `https://github.com/${a.repo}/issues/${a.numero}`;
+  delete a.antes; delete a.despues;
 }
 
 // Repositorios nuevos (los más recientes, aunque su creación ya no esté en los eventos).
