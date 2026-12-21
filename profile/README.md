@@ -21,7 +21,7 @@
 
 **Actividad reciente**
 
-- **20 dic** · Se abrió [#1 Renueva la portada de la organización con la marca WillEdTech](https://github.com/willedtech/.github/pull/1) en [.github](https://github.com/willedtech/.github)
+- **20 dic** · Se abrió [#1 Portada de la organización tipo panel, con actividad automática](https://github.com/willedtech/.github/pull/1) en [.github](https://github.com/willedtech/.github)
 
 </td><td valign="top">
 
